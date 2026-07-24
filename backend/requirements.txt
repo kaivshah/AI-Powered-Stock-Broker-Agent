@@ -1,0 +1,56 @@
+# -- Web framework --
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+
+# -- Database --
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.13.3
+
+# -- Validation / settings --
+pydantic>=2.9.2
+pydantic-settings>=2.6.0
+email-validator==2.2.0
+
+# -- Auth --
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# -- AI / LLM --
+anthropic>=0.40.0
+
+# -- Market data + indicators --
+yfinance>=0.2.50
+pandas>=2.1.0
+numpy>=1.26.0
+
+# -- Document parsing --
+pdfplumber==0.11.4
+openpyxl==3.1.5
+
+# -- Caching / async task queue --
+redis==5.2.0
+celery==5.4.0
+
+# -- News (Phase 2 readiness) --
+feedparser==6.0.11
+
+# -- Logging --
+structlog==24.4.0
+
+# -- HTTP / misc --
+httpx>=0.24.0
+aiofiles==24.1.0
+python-dotenv==1.0.1
+tenacity==9.0.0
+
+# -- Testing (dev only) --
+pytest==8.3.3
+pytest-asyncio==0.24.0
+aiosqlite==0.20.0
+
+# -- Phase 5: monitoring --
+sentry-sdk[fastapi,celery,sqlalchemy]==2.17.0

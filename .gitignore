@@ -1,0 +1,64 @@
+# ══════════════════════════════════════════════════════════════
+# Root .gitignore — stock-broker-agent-phase1 (monorepo)
+# Covers: stock-broker-agent (Python/FastAPI) + stock-broker-agent-dashboard (Next.js)
+# Patterns use ** so they match at any depth, regardless of subfolder.
+# ══════════════════════════════════════════════════════════════
+
+# ── Secrets / environment files — NEVER commit these ────────────
+**/.env
+**/.env.local
+**/.env.*.local
+**/.env.production
+**/.env.development
+# .env.example is intentionally NOT ignored — it's the safe template
+
+# ── Python (backend) ─────────────────────────────────────────────
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+**/*.egg-info/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.db
+**/*.sqlite3
+**/celerybeat-schedule
+**/celerybeat.pid
+**/dist/
+**/build/
+**/.coverage
+**/htmlcov/
+
+# ── Node / Next.js (frontend) ────────────────────────────────────
+**/node_modules/
+**/.next/
+**/out/
+**/.turbo/
+**/next-env.d.ts
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.pnpm-debug.log*
+**/*.tsbuildinfo
+
+# ── Editor / OS ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ───────────────────────────────────────────────────────
+**/*.log
+**/logs/
+
+# ── Misc local artifacts ─────────────────────────────────────────
+**/.cache/
+**/tmp/
+**/*.local
